@@ -1,0 +1,285 @@
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #120018;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+/* --- Componentes Reutilizáveis --- */
+
+/* Transições Suaves */
+.botao-legal,
+.caixa-projeto,
+.cartaozinho,
+.botao-zap {
+    transition: all 0.3s ease;
+}
+
+.topo-do-site {
+    text-align: center;
+    padding: 80px 20px 40px;
+}
+
+h1 {
+    font-family: 'Pixelify Sans', cursive;
+    font-size: clamp(36px, 8vw, 70px);
+    color: #8a2be2;
+    margin-bottom: 20px;
+    margin-top: 0;
+    text-shadow: 0 0 10px rgba(138, 43, 226, 0.5);
+}
+
+#meu-nome-zao {
+    color: #8a2be2;
+}
+
+.texto-embaixo-do-nome {
+    font-size: clamp(16px, 3vw, 24px);
+    color: #ddd;
+    max-width: 800px;
+    margin: 0 auto 40px;
+}
+
+.botoes-navegacao {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: 40px 0;
+    flex-wrap: wrap;
+    padding: 0 20px;
+}
+
+.botao-legal {
+    padding: 14px 32px;
+    border-radius: 12px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+    border: 2px solid;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.botao-roxo {
+    background-color: black;
+    color: #fff;
+    border-color: #8a2be2;
+    box-shadow: 0 0 10px rgba(138, 43, 226, 0.3);
+}
+
+.botao-roxo:hover {
+    background-color: #8a2be2;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(138, 43, 226, 0.5);
+}
+
+.botao-transparente {
+    background-color: transparent;
+    color: #fff;
+    border-color: #16d2ff;
+    box-shadow: 0 0 10px rgba(22, 210, 255, 0.3);
+}
+
+.botao-transparente:hover {
+    background-color: rgba(22, 210, 255, 0.1);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(22, 210, 255, 0.5);
+}
+
+.parte-dos-projetos {
+    max-width: 1200px;
+    margin: 60px auto;
+    margin-bottom: 50px;
+    padding: 0 20px;
+}
+
+.caixa-projeto {
+    background: #1a0a2e;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 3px solid #8a2be2;
+    box-shadow: 0 5px 20px rgba(138, 43, 226, 0.3);
+    margin-top: 30px;
+}
+
+.caixa-projeto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(138, 43, 226, 0.5);
+}
+
+.foto-projeto {
+    width: 100%;
+    height: 400px;
+    background-image: url('code.png');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.sombra-em-cima {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 30px;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.9), transparent);
+}
+
+.nome-do-projeto {
+    font-family: 'Pixelify Sans', cursive;
+    font-size: 32px;
+    color: #16d2ff;
+    text-shadow: 0 0 10px rgba(22, 210, 255, 0.5);
+}
+
+.secao-legal {
+    max-width: 1200px;
+    margin: 80px auto;
+    margin-top: 70px;
+    padding: 40px 20px;
+}
+
+.titulo-secao {
+    font-family: 'Pixelify Sans', cursive;
+    font-size: clamp(28px, 5vw, 42px);
+    text-align: center;
+    margin-bottom: 50px;
+    margin-top: 0;
+    color: white;
+    text-shadow: 0 0 10px rgba(138, 43, 226, 0.5);
+}
+
+.caixa-sobre-mim {
+    background: rgba(13, 13, 13, 0.6);
+    backdrop-filter: blur(10px);
+    padding: 40px;
+    border-radius: 20px;
+    border: 2px solid rgba(138, 43, 226, 0.3);
+    font-size: 18px;
+    line-height: 1.8;
+    text-align: center;
+}
+
+.grade-de-coisas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.cartaozinho {
+    background: rgba(13, 13, 13, 0.8);
+    padding: 25px;
+    padding-top: 30px;
+    border-radius: 14px;
+    border: 2px solid rgba(138, 43, 226, 0.4);
+    backdrop-filter: blur(10px);
+}
+
+.cartaozinho:hover {
+    transform: translateY(-8px) scale(1.02);
+    border-color: #8a2be2;
+    box-shadow: 0 10px 30px rgba(138, 43, 226, 0.5);
+}
+
+.cartaozinho h3 {
+    font-family: 'Pixelify Sans', cursive;
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #16d2ff;
+}
+
+.cartaozinho p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #ccc;
+}
+
+.o-que-faco {
+    text-align: center;
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 800px;
+    margin: 0 auto;
+    color: #ddd;
+}
+
+.area-contato {
+    background: #0d0d0d;
+    padding: 60px 40px;
+    border-radius: 20px;
+    text-align: center;
+    border: 2px solid rgba(138, 43, 226, 0.5);
+    box-shadow: 0 0 20px rgba(138, 43, 226, 0.3);
+}
+
+.area-contato p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #ddd;
+}
+
+.botao-zap {
+    display: inline-block;
+    padding: 18px 50px;
+    padding-bottom: 20px;
+    font-family: 'Pixelify Sans', cursive;
+    font-size: 20px;
+    background: black;
+    color: #fff;
+    border: 3px solid #16d2ff;
+    border-radius: 12px;
+    text-decoration: none;
+    box-shadow: 0 0 15px rgba(22, 210, 255, 0.4);
+}
+
+.botao-zap:hover {
+    background: #16d2ff;
+    color: #000;
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(22, 210, 255, 0.6);
+}
+
+.aparecer-devagar {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: .4s;
+}
+
+.aparecer-devagar.ta-visivel {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+    .topo-do-site {
+        padding: 60px 20px 30px;
+    }
+
+    .foto-projeto {
+        height: 250px;
+    }
+
+    .secao-legal {
+        margin: 50px auto;
+        padding: 20px;
+    }
+
+    .caixa-sobre-mim,
+    .area-contato {
+        padding: 30px 20px;
+    }
+
+    .grade-de-coisas {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
